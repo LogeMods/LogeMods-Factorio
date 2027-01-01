@@ -7,6 +7,13 @@ Free quality-of-life mods. Direct downloads and clear, bilingual testing notes.
 | Mod | Version | GitHub ZIP |
 |---|---|---|
 | Quickbar Safety Snapshot | 0.1.1 Beta (2.1.28) · 50 locales | [Download ZIP](https://github.com/LogeMods/LogeMods-Factorio/releases/download/quickbar-safety-v0.1.1-beta/logemods-quickbar-safety_0.1.1.zip) · [Release notes](https://github.com/LogeMods/LogeMods-Factorio/releases/tag/quickbar-safety-v0.1.1-beta) |
+| Fluid Switch Watch | 0.1.0 Beta (2.1.28) · 50 locales | [Download ZIP](https://github.com/LogeMods/LogeMods-Factorio/releases/download/fluid-switch-watch-v0.1.0-beta/logemods-fluid-switch-watch_0.1.0.zip) · [Release notes](https://github.com/LogeMods/LogeMods-Factorio/releases/tag/fluid-switch-watch-v0.1.0-beta) |
+
+### Fluid Switch Watch
+
+Opt-in assembler monitoring: warns of possible fluid loss after a recipe or recipe-quality change, without changing the machine or claiming proof of destruction. Install the ZIP unchanged, then hover over your assembler and press Alt+Shift+F to toggle. 50 locales, 686 native checks including manual and actual circuit changes, 300 locale-string checks. GUI, saving/loading and multiplayer unverified; base 2.1.28 only.
+
+**Deutsch:** Bei einem Rezeptwechsel meldet die Mod den möglichen Flüssigkeitsverlust. Keine Änderung oder Erstattung; Alt+Umschalt+F schaltet die Überwachung um. Beta auf einer Spielstandkopie testen.
 
 ### Quickbar Safety Snapshot
 
