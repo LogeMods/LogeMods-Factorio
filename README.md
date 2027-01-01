@@ -28,3 +28,15 @@ Save ordinary quickbar filters before reorganizing or importing. Preview, confir
 Sicherung der normalen Schnellleistenfilter vor Import oder größerem Umbau. Vorschau, Bestätigung und Rückgängig; Baupläne, Fernsteuerungen und Einzelobjekte bleiben unverändert. ZIP direkt in `%APPDATA%\Factorio\mods` legen und im Spiel aktivieren. Vorher Spielstand sichern. Beta: 50 Sprachvarianten, 850 Schlüssel-/Platzhalterprüfungen, sieben native Headless-Läufe mit je 34 Prüfungen. KI-gestützte Übersetzungen; Korrekturen willkommen. Grafische Bedienung und Speicher-/Ladetest noch offen.
 
 **Feedback:** [Issues](https://github.com/LogeMods/LogeMods-Factorio/issues). Voluntary support / freiwillige Unterstützung: [Ko-fi](https://ko-fi.com/logemods).
+
+
+## Official Factorio Mod Portal
+
+Both free betas are also published in the official in-game Mod Portal. Use one installation method only.
+
+- [Quickbar Safety Snapshot 0.1.1](https://mods.factorio.com/mod/logemods-quickbar-safety)
+- [Fluid Switch Watch 0.1.0](https://mods.factorio.com/mod/logemods-fluid-switch-watch)
+
+License: [LogeMods Free Mod License](LICENSE), as selected on the Mod Portal.
+
+**Deutsch:** Beide Betas können direkt über die Modverwaltung im Spiel installiert werden. Eine Installation genügt; alternativ ist der ZIP-Download oben weiterhin verfügbar.
